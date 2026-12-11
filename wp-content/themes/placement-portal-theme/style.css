@@ -1,0 +1,29 @@
+
+/*
+Theme Name: Placement Portal
+Author: Harsh Patel
+Description: Custom theme for College Placement and Resume Verification Portal
+Version: 1.0
+*/
+
+/*========= GLOBAL STYLING =========*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f7fa;
+    color: #222;
+}
+
+/*========= MAIN CONTAINER =========*/
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
