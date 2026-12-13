@@ -29,3 +29,15 @@ function placement_portal_register_menus() {
 }
 
 add_action('after_setup_theme', 'placement_portal_register_menus');
+
+
+//========= THEME SUPPORT =========//
+
+function placement_portal_theme_setup() {
+
+    // Enable featured images for posts and pages
+    add_theme_support('post-thumbnails');
+
+}
+
+add_action('after_setup_theme', 'placement_portal_theme_setup');

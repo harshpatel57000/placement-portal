@@ -24,13 +24,23 @@
 
         <h2>Placement Portal</h2>
 
-        <nav>
-            <a href="<?php echo esc_url(home_url('/')); ?>">Home</a>
-            <a href="#">About</a>
-            <a href="#">Students</a>
-            <a href="#">Recruiters</a>
-            <a href="#">Contact</a>
-        </nav>
+        <nav class="main-navigation">
+
+    <?php
+
+    wp_nav_menu(array(
+
+        'theme_location' => 'primary-menu',
+
+        'container' => false,
+
+        'fallback_cb' => false
+
+    ));
+
+    ?>
+
+</nav>
 
     </div>
 
