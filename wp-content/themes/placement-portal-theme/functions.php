@@ -33,11 +33,24 @@ add_action('after_setup_theme', 'placement_portal_register_menus');
 
 //========= THEME SUPPORT =========//
 
+//========= THEME SUPPORT =========//
+
 function placement_portal_theme_setup() {
 
-    // Enable featured images for posts and pages
+    // Enable featured images
     add_theme_support('post-thumbnails');
 
+    // Enable custom logo
+    add_theme_support('custom-logo', array(
+        'height'      => 100,
+        'width'       => 300,
+        'flex-height' => true,
+        'flex-width'  => true,
+    ));
+
+    // Let WordPress manage the page title
+    add_theme_support('title-tag');
 }
 
 add_action('after_setup_theme', 'placement_portal_theme_setup');
+

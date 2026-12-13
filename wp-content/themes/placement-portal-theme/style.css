@@ -1,111 +1,106 @@
 /*==================================================
-  CAMPUSBRIDGE - GLOBAL DESIGN SYSTEM
+  CAMPUSBRIDGE HEADER
 ==================================================*/
 
-/*========= COLOUR VARIABLES =========*/
+/*========= HEADER CONTAINER =========*/
 
-:root {
-    --primary-color: #172B4D;
-    --primary-hover: #243F68;
-
-    --secondary-color: #F1F3F6;
-    --background-color: #FFFFFF;
-
-    --text-color: #263238;
-    --muted-color: #718096;
-
-    --border-color: #E2E8F0;
-
-    --success-color: #16A36A;
-
-    --card-shadow: 0 4px 18px rgba(23, 43, 77, 0.08);
+.main-header {
+    width: 100%;
+    background: #FFFFFF;
+    border-bottom: 1px solid #E2E8F0;
+    padding: 15px 0;
+    position: relative;
+    z-index: 100;
 }
 
-/*========= GLOBAL RESET =========*/
+.header-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
 
-* {
+/*========= BRANDING =========*/
+
+.site-branding {
+    display: flex;
+    align-items: center;
+}
+
+.brand-name {
+    font-size: 27px;
+    font-weight: 800;
+    color: #172B4D;
+    letter-spacing: -1px;
+}
+
+.custom-logo {
+    max-width: 220px;
+    max-height: 65px;
+    width: auto;
+    height: auto;
+}
+
+/*========= NAVIGATION =========*/
+
+.main-navigation ul {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    list-style: none;
     margin: 0;
     padding: 0;
-    box-sizing: border-box;
 }
 
-/*========= BODY =========*/
-
-body {
-    font-family: 'Inter', Arial, sans-serif;
-    background-color: var(--background-color);
-    color: var(--text-color);
-    line-height: 1.6;
-    font-size: 16px;
+.main-navigation ul li {
+    margin: 0;
 }
 
-/*========= HEADINGS =========*/
-
-h1, h2, h3, h4, h5, h6 {
-    color: var(--primary-color);
-    line-height: 1.3;
-    font-weight: 700;
+.main-navigation ul li a {
+    color: #172B4D;
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.3s ease;
 }
 
-/*========= LINKS =========*/
+.main-navigation ul li a:hover {
+    color: #718096;
+}
 
-a {
-    color: var(--primary-color);
+/*========= LOGIN BUTTON =========*/
+
+.header-login-button {
+    display: inline-block;
+    background: #172B4D;
+    color: #FFFFFF;
+    padding: 11px 25px;
+    border-radius: 6px;
+    font-weight: 600;
     text-decoration: none;
 }
 
-a:hover {
-    color: var(--primary-hover);
-}
-
-/*========= CONTAINER =========*/
-
-.container {
-    width: 90%;
-    max-width: 1200px;
-    margin: 0 auto;
-}
-
-/*========= BUTTONS =========*/
-
-button,
-.button,
-.hero-button {
-    display: inline-block;
-    background-color: var(--primary-color);
-    color: #FFFFFF;
-    padding: 12px 25px;
-    border: none;
-    border-radius: 6px;
-    font-size: 15px;
-    font-weight: 600;
-    cursor: pointer;
-    transition: 0.3s ease;
-}
-
-button:hover,
-.button:hover,
-.hero-button:hover {
-    background-color: var(--primary-hover);
+.header-login-button:hover {
+    background: #243F68;
     color: #FFFFFF;
 }
 
-/*========= SECTION SPACING =========*/
+/*========= MOBILE HEADER =========*/
 
-section {
-    padding-top: 65px;
-    padding-bottom: 65px;
-}
+@media (max-width: 900px) {
 
-/*========= RESPONSIVE =========*/
-
-@media (max-width: 768px) {
-    .container {
-        width: 92%;
+    .header-container {
+        flex-wrap: wrap;
+        justify-content: center;
     }
 
-    section {
-        padding-top: 45px;
-        padding-bottom: 45px;
+    .main-navigation {
+        width: 100%;
+    }
+
+    .main-navigation ul {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 18px;
     }
 }
