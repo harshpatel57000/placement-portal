@@ -104,3 +104,230 @@
         gap: 18px;
     }
 }
+
+/*==================================================
+  CAMPUSBRIDGE HERO SECTION
+==================================================*/
+
+/*========= HERO MAIN =========*/
+
+.hero-section {
+    background: #F1F3F6;
+    padding: 90px 0;
+}
+
+.hero-container {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    align-items: center;
+    gap: 60px;
+}
+
+/*========= HERO CONTENT =========*/
+
+.hero-label {
+    display: inline-block;
+    color: #172B4D;
+    background: #E1E7F0;
+    padding: 7px 14px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 22px;
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 22px;
+    color: #172B4D;
+}
+
+.hero-content h1 span {
+    display: block;
+    color: #526784;
+}
+
+.hero-content p {
+    max-width: 550px;
+    color: #718096;
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+/*========= HERO BUTTONS =========*/
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.hero-primary-button,
+.hero-secondary-button {
+    display: inline-block;
+    padding: 13px 24px;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.hero-primary-button {
+    background: #172B4D;
+    color: #FFFFFF;
+}
+
+.hero-primary-button:hover {
+    background: #243F68;
+    color: #FFFFFF;
+}
+
+.hero-secondary-button {
+    border: 1px solid #172B4D;
+    color: #172B4D;
+    background: transparent;
+}
+
+.hero-secondary-button:hover {
+    background: #172B4D;
+    color: #FFFFFF;
+}
+
+.hero-trust-text {
+    margin-top: 28px;
+    color: #718096;
+    font-size: 13px;
+}
+
+/*========= HERO STATISTICS CARD =========*/
+
+.hero-visual {
+    display: flex;
+    justify-content: center;
+}
+
+.hero-card {
+    width: 100%;
+    max-width: 400px;
+    background: #FFFFFF;
+    border-radius: 14px;
+    padding: 28px;
+    box-shadow: 0 12px 35px rgba(23, 43, 77, 0.10);
+}
+
+.hero-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #172B4D;
+    font-weight: 700;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #E2E8F0;
+}
+
+.status-badge {
+    background: #E7F5ED;
+    color: #16804A;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+.hero-card-body {
+    padding: 15px 0;
+}
+
+.hero-stat {
+    display: flex;
+    flex-direction: column;
+    padding: 15px 0;
+    border-bottom: 1px solid #E2E8F0;
+}
+
+.stat-number {
+    color: #172B4D;
+    font-size: 30px;
+    font-weight: 800;
+}
+
+.stat-label {
+    color: #718096;
+    font-size: 14px;
+}
+
+.hero-card-footer {
+    padding-top: 15px;
+    color: #526784;
+    font-size: 13px;
+    text-align: center;
+}
+
+/*========= FEATURES SECTION =========*/
+
+.features {
+    text-align: center;
+}
+
+.features h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.features-description {
+    max-width: 650px;
+    margin: 0 auto 35px;
+    color: #718096;
+}
+
+.feature-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.feature-card {
+    background: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 10px;
+    padding: 30px;
+    text-align: left;
+    box-shadow: 0 4px 15px rgba(23, 43, 77, 0.04);
+}
+
+.feature-card h3 {
+    margin-bottom: 12px;
+}
+
+.feature-card p {
+    color: #718096;
+    line-height: 1.7;
+}
+
+/*========= RESPONSIVE HERO =========*/
+
+@media (max-width: 768px) {
+
+    .hero-container {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .hero-content h1 {
+        font-size: 36px;
+    }
+
+    .hero-visual {
+        width: 100%;
+    }
+
+    .feature-list {
+        grid-template-columns: 1fr;
+    }
+
+    .features h2 {
+        font-size: 26px;
+    }
+
+}
