@@ -156,3 +156,24 @@ body {
     }
 
 }
+
+/*========= 404 PAGE =========*/
+
+.error-section {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.error-section h1 {
+    font-size: 100px;
+    color: #176b45;
+}
+
+.error-section h2 {
+    margin-bottom: 15px;
+}
+
+.error-section p {
+    margin-bottom: 30px;
+    color: #666;
+}

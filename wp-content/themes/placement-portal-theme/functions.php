@@ -15,3 +15,17 @@ function placement_portal_enqueue_styles() {
 }
 
 add_action('wp_enqueue_scripts', 'placement_portal_enqueue_styles');
+
+//========= REGISTER NAVIGATION MENU =========//
+
+function placement_portal_register_menus() {
+
+    register_nav_menus(array(
+
+        'primary-menu' => 'Primary Navigation Menu'
+
+    ));
+
+}
+
+add_action('after_setup_theme', 'placement_portal_register_menus');
