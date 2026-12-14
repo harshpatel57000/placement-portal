@@ -331,3 +331,194 @@
     }
 
 }
+
+
+/*==================================================
+  HOW CAMPUSBRIDGE WORKS
+==================================================*/
+
+.how-it-works {
+    background: #F1F3F6;
+    padding: 75px 5%;
+}
+
+/*========= SECTION HEADING =========*/
+
+.section-heading {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 45px;
+}
+
+.section-label {
+    display: inline-block;
+    color: #526784;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-bottom: 12px;
+}
+
+.section-heading h2 {
+    font-size: 34px;
+    margin-bottom: 12px;
+}
+
+.section-heading p {
+    color: #718096;
+}
+
+/*========= STEPS CONTAINER =========*/
+
+.steps-container {
+    max-width: 1200px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+/*========= STEP CARD =========*/
+
+.step-card {
+    background: #FFFFFF;
+    padding: 35px 28px;
+    border-radius: 10px;
+    border: 1px solid #E2E8F0;
+    transition: 0.3s ease;
+}
+
+.step-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(23, 43, 77, 0.08);
+}
+
+.step-number {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #172B4D;
+    color: #FFFFFF;
+
+    border-radius: 50%;
+    font-size: 17px;
+    font-weight: 700;
+
+    margin-bottom: 22px;
+}
+
+.step-card h3 {
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.step-card p {
+    color: #718096;
+    line-height: 1.8;
+}
+
+/*========= RESPONSIVE =========*/
+
+@media (max-width: 768px) {
+
+    .steps-container {
+        grid-template-columns: 1fr;
+    }
+
+    .section-heading h2 {
+        font-size: 27px;
+    }
+
+}
+
+
+/*==================================================
+  LATEST ANNOUNCEMENTS
+==================================================*/
+
+.announcements-section {
+    padding: 75px 5%;
+    background: #FFFFFF;
+}
+
+.announcements-grid {
+    max-width: 1200px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+/*========= ANNOUNCEMENT CARD =========*/
+
+.announcement-card {
+    background: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.3s ease;
+}
+
+.announcement-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(23, 43, 77, 0.08);
+}
+
+/*========= IMAGE =========*/
+
+.announcement-image img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+/*========= CONTENT =========*/
+
+.announcement-content {
+    padding: 25px;
+}
+
+.announcement-date {
+    color: #718096;
+    font-size: 13px;
+}
+
+.announcement-content h3 {
+    font-size: 20px;
+    margin: 12px 0;
+}
+
+.announcement-content h3 a {
+    color: #172B4D;
+}
+
+.announcement-content p {
+    color: #718096;
+    line-height: 1.7;
+    margin-bottom: 18px;
+}
+
+.announcement-link {
+    color: #172B4D;
+    font-weight: 700;
+}
+
+.announcement-link:hover {
+    color: #526784;
+}
+
+/*========= RESPONSIVE =========*/
+
+@media (max-width: 768px) {
+
+    .announcements-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
