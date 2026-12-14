@@ -16,6 +16,8 @@
 
 <header class="main-header">
 
+    <div class="design-box">
+
     <div class="container header-container">
 
         <!--========= LOGO =========-->
@@ -60,6 +62,8 @@
             </a>
 
         </div>
+
+    </div>
 
     </div>
 

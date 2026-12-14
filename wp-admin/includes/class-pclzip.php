@@ -162,15 +162,15 @@
   define( 'PCLZIP_ATT_FILE_COMMENT', 79006 );
 
   // ----- Call backs values
-  define( 'PCLZIP_CB_PRE_EXTRACT', 78001 );
-  define( 'PCLZIP_CB_POST_EXTRACT', 78002 );
-  define( 'PCLZIP_CB_PRE_ADD', 78003 );
-  define( 'PCLZIP_CB_POST_ADD', 78004 );
+  define( 'PCLZIP_pp_PRE_EXTRACT', 78001 );
+  define( 'PCLZIP_pp_POST_EXTRACT', 78002 );
+  define( 'PCLZIP_pp_PRE_ADD', 78003 );
+  define( 'PCLZIP_pp_POST_ADD', 78004 );
   /* For future use
-  define( 'PCLZIP_CB_PRE_LIST', 78005 );
-  define( 'PCLZIP_CB_POST_LIST', 78006 );
-  define( 'PCLZIP_CB_PRE_DELETE', 78007 );
-  define( 'PCLZIP_CB_POST_DELETE', 78008 );
+  define( 'PCLZIP_pp_PRE_LIST', 78005 );
+  define( 'PCLZIP_pp_POST_LIST', 78006 );
+  define( 'PCLZIP_pp_PRE_DELETE', 78007 );
+  define( 'PCLZIP_pp_POST_DELETE', 78008 );
   */
 
   // --------------------------------------------------------------------------------
@@ -265,8 +265,8 @@
   //   PCLZIP_OPT_REMOVE_PATH :
   //   PCLZIP_OPT_REMOVE_ALL_PATH :
   //   PCLZIP_OPT_COMMENT :
-  //   PCLZIP_CB_PRE_ADD :
-  //   PCLZIP_CB_POST_ADD :
+  //   PCLZIP_pp_PRE_ADD :
+  //   PCLZIP_pp_POST_ADD :
   // Return Values :
   //   0 on failure,
   //   The list of the added files, with a status of the add action.
@@ -303,8 +303,8 @@
                                             array (PCLZIP_OPT_REMOVE_PATH => 'optional',
                                                    PCLZIP_OPT_REMOVE_ALL_PATH => 'optional',
                                                    PCLZIP_OPT_ADD_PATH => 'optional',
-                                                   PCLZIP_CB_PRE_ADD => 'optional',
-                                                   PCLZIP_CB_POST_ADD => 'optional',
+                                                   PCLZIP_pp_PRE_ADD => 'optional',
+                                                   PCLZIP_pp_POST_ADD => 'optional',
                                                    PCLZIP_OPT_NO_COMPRESSION => 'optional',
                                                    PCLZIP_OPT_COMMENT => 'optional',
                                                    PCLZIP_OPT_TEMP_FILE_THRESHOLD => 'optional',
@@ -448,8 +448,8 @@
   //   PCLZIP_OPT_COMMENT :
   //   PCLZIP_OPT_ADD_COMMENT :
   //   PCLZIP_OPT_PREPEND_COMMENT :
-  //   PCLZIP_CB_PRE_ADD :
-  //   PCLZIP_CB_POST_ADD :
+  //   PCLZIP_pp_PRE_ADD :
+  //   PCLZIP_pp_POST_ADD :
   // Return Values :
   //   0 on failure,
   //   The list of the added files, with a status of the add action.
@@ -486,8 +486,8 @@
                                             array (PCLZIP_OPT_REMOVE_PATH => 'optional',
                                                    PCLZIP_OPT_REMOVE_ALL_PATH => 'optional',
                                                    PCLZIP_OPT_ADD_PATH => 'optional',
-                                                   PCLZIP_CB_PRE_ADD => 'optional',
-                                                   PCLZIP_CB_POST_ADD => 'optional',
+                                                   PCLZIP_pp_PRE_ADD => 'optional',
+                                                   PCLZIP_pp_POST_ADD => 'optional',
                                                    PCLZIP_OPT_NO_COMPRESSION => 'optional',
                                                    PCLZIP_OPT_COMMENT => 'optional',
                                                    PCLZIP_OPT_ADD_COMMENT => 'optional',
@@ -694,8 +694,8 @@
   //   PCLZIP_OPT_ADD_PATH :
   //   PCLZIP_OPT_REMOVE_PATH :
   //   PCLZIP_OPT_REMOVE_ALL_PATH :
-  //   PCLZIP_CB_PRE_EXTRACT :
-  //   PCLZIP_CB_POST_EXTRACT :
+  //   PCLZIP_pp_PRE_EXTRACT :
+  //   PCLZIP_pp_POST_EXTRACT :
   // Return Values :
   //   0 or a negative value on failure,
   //   The list of the extracted files, with a status of the action.
@@ -740,8 +740,8 @@
                                                    PCLZIP_OPT_REMOVE_PATH => 'optional',
                                                    PCLZIP_OPT_REMOVE_ALL_PATH => 'optional',
                                                    PCLZIP_OPT_ADD_PATH => 'optional',
-                                                   PCLZIP_CB_PRE_EXTRACT => 'optional',
-                                                   PCLZIP_CB_POST_EXTRACT => 'optional',
+                                                   PCLZIP_pp_PRE_EXTRACT => 'optional',
+                                                   PCLZIP_pp_POST_EXTRACT => 'optional',
                                                    PCLZIP_OPT_SET_CHMOD => 'optional',
                                                    PCLZIP_OPT_BY_NAME => 'optional',
                                                    PCLZIP_OPT_BY_EREG => 'optional',
@@ -850,8 +850,8 @@
   //     The resulting content is in a new field 'content' in the file
   //     structure.
   //     This option must be used alone (any other options are ignored).
-  //   PCLZIP_CB_PRE_EXTRACT :
-  //   PCLZIP_CB_POST_EXTRACT :
+  //   PCLZIP_pp_PRE_EXTRACT :
+  //   PCLZIP_pp_POST_EXTRACT :
   // Return Values :
   //   0 on failure,
   //   The list of the extracted files, with a status of the action.
@@ -902,8 +902,8 @@
                                                    PCLZIP_OPT_REMOVE_ALL_PATH => 'optional',
                                                    PCLZIP_OPT_EXTRACT_AS_STRING => 'optional',
                                                    PCLZIP_OPT_ADD_PATH => 'optional',
-                                                   PCLZIP_CB_PRE_EXTRACT => 'optional',
-                                                   PCLZIP_CB_POST_EXTRACT => 'optional',
+                                                   PCLZIP_pp_PRE_EXTRACT => 'optional',
+                                                   PCLZIP_pp_POST_EXTRACT => 'optional',
                                                    PCLZIP_OPT_SET_CHMOD => 'optional',
                                                    PCLZIP_OPT_REPLACE_NEWER => 'optional'
                                                    ,PCLZIP_OPT_STOP_ON_ERROR => 'optional'
@@ -1744,15 +1744,15 @@
         break;
 
         // ----- Look for options that request a call-back
-        case PCLZIP_CB_PRE_EXTRACT :
-        case PCLZIP_CB_POST_EXTRACT :
-        case PCLZIP_CB_PRE_ADD :
-        case PCLZIP_CB_POST_ADD :
+        case PCLZIP_pp_PRE_EXTRACT :
+        case PCLZIP_pp_POST_EXTRACT :
+        case PCLZIP_pp_PRE_ADD :
+        case PCLZIP_pp_POST_ADD :
         /* for future use
-        case PCLZIP_CB_PRE_DELETE :
-        case PCLZIP_CB_POST_DELETE :
-        case PCLZIP_CB_PRE_LIST :
-        case PCLZIP_CB_POST_LIST :
+        case PCLZIP_pp_PRE_DELETE :
+        case PCLZIP_pp_POST_DELETE :
+        case PCLZIP_pp_PRE_LIST :
+        case PCLZIP_pp_POST_LIST :
         */
           // ----- Check the number of parameters
           if (($i+1) >= $p_size) {
@@ -2615,7 +2615,7 @@
     }
 
     // ----- Look for pre-add callback
-    if (isset($p_options[PCLZIP_CB_PRE_ADD])) {
+    if (isset($p_options[PCLZIP_pp_PRE_ADD])) {
 
       // ----- Generate a local information
       $v_local_header = array();
@@ -2624,7 +2624,7 @@
       // ----- Call the callback
       // Here I do not use call_user_func() because I need to send a reference to the
       // header.
-      $v_result = $p_options[PCLZIP_CB_PRE_ADD](PCLZIP_CB_PRE_ADD, $v_local_header);
+      $v_result = $p_options[PCLZIP_pp_PRE_ADD](PCLZIP_pp_PRE_ADD, $v_local_header);
       if ($v_result == 0) {
         // ----- Change the file status
         $p_header['status'] = "skipped";
@@ -2773,7 +2773,7 @@
     }
 
     // ----- Look for post-add callback
-    if (isset($p_options[PCLZIP_CB_POST_ADD])) {
+    if (isset($p_options[PCLZIP_pp_POST_ADD])) {
 
       // ----- Generate a local information
       $v_local_header = array();
@@ -2782,7 +2782,7 @@
       // ----- Call the callback
       // Here I do not use call_user_func() because I need to send a reference to the
       // header.
-      $v_result = $p_options[PCLZIP_CB_POST_ADD](PCLZIP_CB_POST_ADD, $v_local_header);
+      $v_result = $p_options[PCLZIP_pp_POST_ADD](PCLZIP_pp_POST_ADD, $v_local_header);
       if ($v_result == 0) {
         // ----- Ignored
         $v_result = 1;
@@ -3695,7 +3695,7 @@
     }
 
     // ----- Look for pre-extract callback
-    if (isset($p_options[PCLZIP_CB_PRE_EXTRACT])) {
+    if (isset($p_options[PCLZIP_pp_PRE_EXTRACT])) {
 
       // ----- Generate a local information
       $v_local_header = array();
@@ -3704,7 +3704,7 @@
       // ----- Call the callback
       // Here I do not use call_user_func() because I need to send a reference to the
       // header.
-      $v_result = $p_options[PCLZIP_CB_PRE_EXTRACT](PCLZIP_CB_PRE_EXTRACT, $v_local_header);
+      $v_result = $p_options[PCLZIP_pp_PRE_EXTRACT](PCLZIP_pp_PRE_EXTRACT, $v_local_header);
       if ($v_result == 0) {
         // ----- Change the file status
         $p_entry['status'] = "skipped";
@@ -3946,7 +3946,7 @@
   	}
 
     // ----- Look for post-extract callback
-    elseif (isset($p_options[PCLZIP_CB_POST_EXTRACT])) {
+    elseif (isset($p_options[PCLZIP_pp_POST_EXTRACT])) {
 
       // ----- Generate a local information
       $v_local_header = array();
@@ -3955,7 +3955,7 @@
       // ----- Call the callback
       // Here I do not use call_user_func() because I need to send a reference to the
       // header.
-      $v_result = $p_options[PCLZIP_CB_POST_EXTRACT](PCLZIP_CB_POST_EXTRACT, $v_local_header);
+      $v_result = $p_options[PCLZIP_pp_POST_EXTRACT](PCLZIP_pp_POST_EXTRACT, $v_local_header);
 
       // ----- Look for abort result
       if ($v_result == 2) {
@@ -4065,7 +4065,7 @@
     }
 
     // ----- Look for pre-extract callback
-    if (isset($p_options[PCLZIP_CB_PRE_EXTRACT])) {
+    if (isset($p_options[PCLZIP_pp_PRE_EXTRACT])) {
 
       // ----- Generate a local information
       $v_local_header = array();
@@ -4074,8 +4074,8 @@
       // ----- Call the callback
       // Here I do not use call_user_func() because I need to send a reference to the
       // header.
-//      eval('$v_result = '.$p_options[PCLZIP_CB_PRE_EXTRACT].'(PCLZIP_CB_PRE_EXTRACT, $v_local_header);');
-      $v_result = $p_options[PCLZIP_CB_PRE_EXTRACT](PCLZIP_CB_PRE_EXTRACT, $v_local_header);
+//      eval('$v_result = '.$p_options[PCLZIP_pp_PRE_EXTRACT].'(PCLZIP_pp_PRE_EXTRACT, $v_local_header);');
+      $v_result = $p_options[PCLZIP_pp_PRE_EXTRACT](PCLZIP_pp_PRE_EXTRACT, $v_local_header);
       if ($v_result == 0) {
         // ----- Change the file status
         $p_entry['status'] = "skipped";
@@ -4143,7 +4143,7 @@
 	}
 
     // ----- Look for post-extract callback
-    elseif (isset($p_options[PCLZIP_CB_POST_EXTRACT])) {
+    elseif (isset($p_options[PCLZIP_pp_POST_EXTRACT])) {
 
       // ----- Generate a local information
       $v_local_header = array();
@@ -4152,7 +4152,7 @@
       // ----- Call the callback
       // Here I do not use call_user_func() because I need to send a reference to the
       // header.
-      $v_result = $p_options[PCLZIP_CB_POST_EXTRACT](PCLZIP_CB_POST_EXTRACT, $v_local_header);
+      $v_result = $p_options[PCLZIP_pp_POST_EXTRACT](PCLZIP_pp_POST_EXTRACT, $v_local_header);
 
       // ----- Look for abort result
       if ($v_result == 2) {
@@ -4189,7 +4189,7 @@
     }
 
     // ----- Look for pre-extract callback
-    if (isset($p_options[PCLZIP_CB_PRE_EXTRACT])) {
+    if (isset($p_options[PCLZIP_pp_PRE_EXTRACT])) {
 
       // ----- Generate a local information
       $v_local_header = array();
@@ -4198,7 +4198,7 @@
       // ----- Call the callback
       // Here I do not use call_user_func() because I need to send a reference to the
       // header.
-      $v_result = $p_options[PCLZIP_CB_PRE_EXTRACT](PCLZIP_CB_PRE_EXTRACT, $v_local_header);
+      $v_result = $p_options[PCLZIP_pp_PRE_EXTRACT](PCLZIP_pp_PRE_EXTRACT, $v_local_header);
       if ($v_result == 0) {
         // ----- Change the file status
         $p_entry['status'] = "skipped";
@@ -4265,7 +4265,7 @@
   	}
 
     // ----- Look for post-extract callback
-    elseif (isset($p_options[PCLZIP_CB_POST_EXTRACT])) {
+    elseif (isset($p_options[PCLZIP_pp_POST_EXTRACT])) {
 
       // ----- Generate a local information
       $v_local_header = array();
@@ -4278,7 +4278,7 @@
       // ----- Call the callback
       // Here I do not use call_user_func() because I need to send a reference to the
       // header.
-      $v_result = $p_options[PCLZIP_CB_POST_EXTRACT](PCLZIP_CB_POST_EXTRACT, $v_local_header);
+      $v_result = $p_options[PCLZIP_pp_POST_EXTRACT](PCLZIP_pp_POST_EXTRACT, $v_local_header);
 
       // ----- Swap back the content to header
       $p_string = $v_local_header['content'];
@@ -5687,7 +5687,7 @@
     for (reset($v_list); $v_key = key($v_list); next($v_list)) {
 	    $v_prefix = substr($v_key, 0, 10);
 	    if ((   ($v_prefix == 'PCLZIP_OPT')
-           || ($v_prefix == 'PCLZIP_CB_')
+           || ($v_prefix == 'PCLZIP_pp_')
            || ($v_prefix == 'PCLZIP_ATT'))
 	        && ($v_list[$v_key] == $p_option)) {
         return $v_key;

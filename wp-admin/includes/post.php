@@ -2267,7 +2267,7 @@ function redirect_post( $post_id = 0 ) {
  * @param array  $terms    Raw term data from the 'tax_input' field.
  * @return int[] Array of sanitized term IDs.
  */
-function taxonomy_meta_box_sanitize_cb_checkboxes( $taxonomy, $terms ) {
+function taxonomy_meta_box_sanitize_pp_checkboxes( $taxonomy, $terms ) {
 	return array_map( 'intval', $terms );
 }
 
@@ -2280,7 +2280,7 @@ function taxonomy_meta_box_sanitize_cb_checkboxes( $taxonomy, $terms ) {
  * @param array|string $terms    Raw term data from the 'tax_input' field.
  * @return array
  */
-function taxonomy_meta_box_sanitize_cb_input( $taxonomy, $terms ) {
+function taxonomy_meta_box_sanitize_pp_input( $taxonomy, $terms ) {
 	/*
 	 * Assume that a 'tax_input' string is a comma-separated list of term names.
 	 * Some languages may use a character other than a comma as a delimiter, so we standardize on

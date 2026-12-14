@@ -6,9 +6,18 @@
 
 .main-header {
     width: 100%;
-    background: #FFFFFF;
+    background: #172B4D;
     border-bottom: 1px solid #E2E8F0;
-    padding: 15px 0;
+    padding: 10px 10px;
+    position: relative;
+    z-index: 100;
+}
+
+.design-box{
+    width: 99%;
+    background: #7b7992;
+    border-radius: 10px;
+    padding: 8px 8px;
     position: relative;
     z-index: 100;
 }
@@ -30,7 +39,7 @@
 .brand-name {
     font-size: 27px;
     font-weight: 800;
-    color: #172B4D;
+    color: #eeeff1;
     letter-spacing: -1px;
 }
 
@@ -57,9 +66,9 @@
 }
 
 .main-navigation ul li a {
-    color: #172B4D;
+    color: #edeef1;
     font-size: 15px;
-    font-weight: 600;
+    font-weight: 700;
     text-decoration: none;
     transition: color 0.3s ease;
 }
@@ -76,7 +85,7 @@
     color: #FFFFFF;
     padding: 11px 25px;
     border-radius: 6px;
-    font-weight: 600;
+    font-weight: 700;
     text-decoration: none;
 }
 
@@ -519,6 +528,601 @@
 
     .announcements-grid {
         grid-template-columns: 1fr;
+    }
+
+}
+
+/*==================================================
+  CAMPUSBRIDGE FOOTER
+==================================================*/
+
+/*========= FOOTER MAIN =========*/
+
+.campus-footer {
+    background: #172B4D;
+    color: #FFFFFF;
+    padding-top: 65px;
+    border-radius: 10px;
+    
+}
+
+/*========= FOOTER CONTAINER =========*/
+
+.footer-container {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1.2fr;
+    gap: 40px;
+    padding-bottom: 50px;
+}
+
+/*========= BRAND =========*/
+
+.footer-brand h2 {
+    color: #FFFFFF;
+    font-size: 27px;
+    margin-bottom: 18px;
+}
+
+.footer-brand p {
+    color: #C7D0DE;
+    line-height: 1.8;
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+.footer-tagline {
+    color: #FFFFFF;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/*========= FOOTER HEADINGS =========*/
+
+.footer-links h3,
+.footer-contact h3 {
+    color: #FFFFFF;
+    font-size: 17px;
+    margin-bottom: 20px;
+}
+
+/*========= FOOTER LINKS =========*/
+
+.footer-links ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.footer-links ul li {
+    margin-bottom: 12px;
+}
+
+.footer-links ul li a {
+    color: #C7D0DE;
+    font-size: 14px;
+    transition: 0.3s ease;
+}
+
+.footer-links ul li a:hover {
+    color: #FFFFFF;
+    padding-left: 5px;
+}
+
+/*========= CONTACT =========*/
+
+.footer-contact p {
+    color: #C7D0DE;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+/*========= FOOTER BOTTOM =========*/
+
+.footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+    padding: 20px 0;
+    text-align: center;
+}
+
+.footer-bottom p {
+    color: #C7D0DE;
+    font-size: 13px;
+    margin: 0;
+}
+
+/*========= RESPONSIVE FOOTER =========*/
+
+@media (max-width: 900px) {
+
+    .footer-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .campus-footer {
+        padding-top: 45px;
+    }
+
+}
+
+/*==================================================
+  CAMPUSBRIDGE STUDENTS PAGE
+==================================================*/
+
+
+/*========= STUDENTS HERO =========*/
+
+.students-hero {
+    background: var(--secondary-color);
+    padding: 100px 0;
+}
+
+.students-hero-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.students-hero-content {
+    max-width: 750px;
+}
+
+.students-label {
+    display: inline-block;
+    color: var(--primary-color);
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.students-hero h1 {
+    color: var(--primary-color);
+    font-size: 44px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.students-hero p {
+    color: var(--muted-color);
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+
+/*========= STUDENT BENEFITS =========*/
+
+.students-benefits {
+    padding: 80px 0;
+}
+
+.students-benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.student-benefit-card {
+    background: var(--background-color);
+    padding: 30px;
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    box-shadow: var(--card-shadow);
+}
+
+.student-benefit-card h3 {
+    color: var(--primary-color);
+    margin-bottom: 12px;
+    font-size: 21px;
+}
+
+.student-benefit-card p {
+    color: var(--muted-color);
+    line-height: 1.7;
+}
+
+
+/*========= STUDENT PROCESS =========*/
+
+.student-process {
+    background: var(--secondary-color);
+    padding: 80px 0;
+}
+
+.student-process-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.process-card {
+    background: var(--background-color);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: var(--card-shadow);
+}
+
+.process-number {
+    color: var(--primary-color);
+    font-size: 32px;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.process-card h3 {
+    color: var(--primary-color);
+    margin-bottom: 12px;
+}
+
+.process-card p {
+    color: var(--muted-color);
+    line-height: 1.7;
+}
+
+
+/*========= STUDENT CTA =========*/
+
+.students-cta {
+    background: var(--primary-color);
+    color: var(--background-color);
+    text-align: center;
+    padding: 75px 20px;
+}
+
+.students-cta h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.students-cta p {
+    color: #E2E8F0;
+    margin-bottom: 25px;
+    line-height: 1.7;
+}
+
+.btn-light {
+    display: inline-block;
+    background: var(--background-color);
+    color: var(--primary-color);
+    padding: 13px 28px;
+    border-radius: 6px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.btn-light:hover {
+    background: var(--secondary-color);
+}
+
+
+/*========= RESPONSIVE DESIGN =========*/
+
+@media (max-width: 768px) {
+
+    .students-hero h1 {
+        font-size: 32px;
+    }
+
+    .students-benefits-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .student-process-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+/*==================================================
+  CAMPUSBRIDGE RECRUITERS PAGE
+==================================================*/
+
+
+/*========= RECRUITERS HERO =========*/
+
+.recruiters-hero {
+    background: var(--secondary-color);
+    padding: 100px 0;
+}
+
+.recruiters-hero-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.recruiters-hero-content {
+    max-width: 750px;
+}
+
+.recruiters-label {
+    display: inline-block;
+    color: var(--primary-color);
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.recruiters-hero h1 {
+    color: var(--primary-color);
+    font-size: 44px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.recruiters-hero p {
+    color: var(--muted-color);
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+
+/*========= RECRUITER BENEFITS =========*/
+
+.recruiter-benefits {
+    padding: 80px 0;
+}
+
+.recruiter-benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.recruiter-benefit-card {
+    background: var(--background-color);
+    padding: 30px;
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    box-shadow: var(--card-shadow);
+}
+
+.recruiter-benefit-card h3 {
+    color: var(--primary-color);
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.recruiter-benefit-card p {
+    color: var(--muted-color);
+    line-height: 1.7;
+}
+
+
+/*========= RECRUITMENT PROCESS =========*/
+
+.recruitment-process {
+    background: var(--secondary-color);
+    padding: 80px 0;
+}
+
+.recruitment-process-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.recruitment-process-card {
+    background: var(--background-color);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: var(--card-shadow);
+}
+
+.recruitment-number {
+    color: var(--primary-color);
+    font-size: 32px;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.recruitment-process-card h3 {
+    color: var(--primary-color);
+    margin-bottom: 12px;
+}
+
+.recruitment-process-card p {
+    color: var(--muted-color);
+    line-height: 1.7;
+}
+
+
+/*========= RECRUITERS CTA =========*/
+
+.recruiters-cta {
+    background: var(--primary-color);
+    color: var(--background-color);
+    text-align: center;
+    padding: 75px 20px;
+}
+
+.recruiters-cta h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.recruiters-cta p {
+    color: #E2E8F0;
+    margin-bottom: 25px;
+    line-height: 1.7;
+}
+
+
+/*========= RESPONSIVE DESIGN =========*/
+
+@media (max-width: 768px) {
+
+    .recruiters-hero h1 {
+        font-size: 32px;
+    }
+
+    .recruiter-benefits-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .recruitment-process-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+/*==================================================
+  CAMPUSBRIDGE CONTACT PAGE
+==================================================*/
+
+
+/*========= CONTACT HERO =========*/
+
+.contact-hero {
+    background: var(--secondary-color);
+    text-align: center;
+    padding: 85px 20px;
+}
+
+.contact-label {
+    color: var(--primary-color);
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.contact-hero h1 {
+    color: var(--primary-color);
+    font-size: 42px;
+    margin: 20px 0;
+}
+
+.contact-hero p {
+    color: var(--muted-color);
+    max-width: 650px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+
+/*========= CONTACT SECTION =========*/
+
+.contact-section {
+    padding: 85px 0;
+}
+
+.contact-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: start;
+}
+
+
+/*========= CONTACT INFORMATION =========*/
+
+.contact-information h2,
+.contact-form-box h2 {
+    color: var(--primary-color);
+    font-size: 28px;
+    margin-bottom: 18px;
+}
+
+.contact-information > p {
+    color: var(--muted-color);
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.contact-detail {
+    margin-bottom: 25px;
+}
+
+.contact-detail h3 {
+    color: var(--primary-color);
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+.contact-detail p {
+    color: var(--muted-color);
+    line-height: 1.7;
+}
+
+
+/*========= CONTACT FORM BOX =========*/
+
+.contact-form-box {
+    background: var(--background-color);
+    padding: 35px;
+    border-radius: 12px;
+    border: 1px solid var(--border-color);
+    box-shadow: var(--card-shadow);
+}
+
+.contact-form-box > p {
+    color: var(--muted-color);
+    line-height: 1.7;
+}
+
+.contact-form-notice {
+    background: var(--secondary-color);
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 25px;
+}
+
+.contact-form-notice p {
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+
+/*========= CONTACT CTA =========*/
+
+.contact-cta {
+    background: var(--primary-color);
+    color: var(--background-color);
+    text-align: center;
+    padding: 75px 20px;
+}
+
+.contact-cta h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.contact-cta p {
+    color: #E2E8F0;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+
+/*========= RESPONSIVE DESIGN =========*/
+
+@media (max-width: 768px) {
+
+    .contact-hero h1 {
+        font-size: 32px;
+    }
+
+    .contact-container {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .contact-form-box {
+        padding: 25px;
     }
 
 }
