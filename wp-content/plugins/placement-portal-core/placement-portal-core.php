@@ -31,6 +31,11 @@ require_once PP_PLUGIN_DIR . 'includes/database.php';
 
 require_once PP_PLUGIN_DIR . 'includes/roles.php';
 
+require_once PP_PLUGIN_DIR . 'includes/student-registration.php';
+
+require_once PP_PLUGIN_DIR . 'includes/student-login.php';
+
+require_once PP_PLUGIN_DIR . 'includes/student-dashboard.php';
 
 //========= PLUGIN ACTIVATION =========//
 
